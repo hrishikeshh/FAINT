@@ -1,0 +1,11 @@
+# Normalise text to LF in the repository, whatever the contributor's platform.
+* text=auto eol=lf
+
+# Binary assets: never diff or convert.
+*.png  binary
+*.jpg  binary
+*.webp binary
+*.mp4  binary
+*.pdf  binary
+*.zip  binary
+*.tar  binary
